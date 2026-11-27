@@ -121,18 +121,96 @@
             </header>
             <nav class="tabs" aria-label="Reading list">
               <a class="tabs__link" href="/books/">Books <span class="tabs__count">8</span></a>
-              <a class="tabs__link is-active" href="/papers/" aria-current="page">Papers <span class="tabs__count">13</span></a>
+              <a class="tabs__link is-active" href="/papers/" aria-current="page">Papers <span class="tabs__count">19</span></a>
             </nav>
             <div class="tag-filter" data-tag-filter role="group" aria-label="Filter papers by topic">
-              <button type="button" class="tag-filter__btn is-active" data-tag="all" aria-pressed="true">All <span class="tag-filter__n">13</span></button>
-              <button type="button" class="tag-filter__btn" data-tag="noisy-labels" aria-pressed="false">Noisy labels <span class="tag-filter__n">7</span></button>
-              <button type="button" class="tag-filter__btn" data-tag="regularization" aria-pressed="false">Regularization <span class="tag-filter__n">4</span></button>
+              <button type="button" class="tag-filter__btn is-active" data-tag="all" aria-pressed="true">All <span class="tag-filter__n">19</span></button>
+              <button type="button" class="tag-filter__btn" data-tag="noisy-labels" aria-pressed="false">Noisy labels <span class="tag-filter__n">13</span></button>
+              <button type="button" class="tag-filter__btn" data-tag="regularization" aria-pressed="false">Regularization <span class="tag-filter__n">6</span></button>
               <button type="button" class="tag-filter__btn" data-tag="semi-supervised" aria-pressed="false">Semi-supervised <span class="tag-filter__n">2</span></button>
-              <button type="button" class="tag-filter__btn" data-tag="theory" aria-pressed="false">Theory <span class="tag-filter__n">2</span></button>
+              <button type="button" class="tag-filter__btn" data-tag="theory" aria-pressed="false">Theory <span class="tag-filter__n">4</span></button>
               <button type="button" class="tag-filter__btn" data-tag="graphs" aria-pressed="false">Graphs <span class="tag-filter__n">1</span></button>
             </div>
-            <p class="tag-filter__count" data-tag-filter-count aria-live="polite">Showing all 13 papers</p>
+            <p class="tag-filter__count" data-tag-filter-count aria-live="polite">Showing all 19 papers</p>
             <ul class="project-grid" data-tag-filter-list>
+              <li data-tags="noisy-labels">
+                <a class="project-card" href="https://arxiv.org/abs/1706.05394" target="_blank" rel="noopener noreferrer">
+                  <div class="project-card__top">
+                    <h2 class="project-card__title">A Closer Look at Memorization in Deep Networks</h2>
+                    <span class="project-card__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+                    </span>
+                  </div>
+                  <p class="project-card__authors">Devansh Arpit, Stanisław Jastrzębski, Nicolas Ballas, David Krueger, Emmanuel Bengio, Maxinder S. Kanwal, Tegan Maharaj, Asja Fischer, Aaron Courville, Yoshua Bengio, Simon Lacoste-Julien</p>
+                  <p class="project-card__venue">ICML &middot; 2017</p>
+                  <ul class="tag-list"><li>Noisy labels</li><li>Memorization</li></ul>
+                </a>
+              </li>
+              <li data-tags="noisy-labels regularization theory">
+                <a class="project-card" href="https://arxiv.org/abs/1903.11680" target="_blank" rel="noopener noreferrer">
+                  <div class="project-card__top">
+                    <h2 class="project-card__title">Gradient Descent with Early Stopping is Provably Robust to Label Noise for Overparameterized Neural Networks</h2>
+                    <span class="project-card__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+                    </span>
+                  </div>
+                  <p class="project-card__authors">Mingchen Li, Mahdi Soltanolkotabi, Samet Oymak</p>
+                  <p class="project-card__venue">AISTATS &middot; 2020</p>
+                  <ul class="tag-list"><li>Noisy labels</li><li>Regularization</li><li>Theory</li><li>Early stopping</li></ul>
+                </a>
+              </li>
+              <li data-tags="noisy-labels regularization">
+                <a class="project-card" href="https://arxiv.org/abs/2007.00151" target="_blank" rel="noopener noreferrer">
+                  <div class="project-card__top">
+                    <h2 class="project-card__title">Early-Learning Regularization Prevents Memorization of Noisy Labels</h2>
+                    <span class="project-card__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+                    </span>
+                  </div>
+                  <p class="project-card__authors">Sheng Liu, Jonathan Niles-Weed, Narges Razavian, Carlos Fernandez-Granda</p>
+                  <p class="project-card__venue">NeurIPS &middot; 2020</p>
+                  <ul class="tag-list"><li>Noisy labels</li><li>Regularization</li><li>Early learning</li></ul>
+                </a>
+              </li>
+              <li data-tags="noisy-labels">
+                <a class="project-card" href="https://arxiv.org/abs/1712.05055" target="_blank" rel="noopener noreferrer">
+                  <div class="project-card__top">
+                    <h2 class="project-card__title">MentorNet: Learning Data-Driven Curriculum for Very Deep Neural Networks on Corrupted Labels</h2>
+                    <span class="project-card__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+                    </span>
+                  </div>
+                  <p class="project-card__authors">Lu Jiang, Zhengyuan Zhou, Thomas Leung, Li-Jia Li, Li Fei-Fei</p>
+                  <p class="project-card__venue">ICML &middot; 2018</p>
+                  <ul class="tag-list"><li>Noisy labels</li><li>Curriculum learning</li></ul>
+                </a>
+              </li>
+              <li data-tags="noisy-labels theory">
+                <a class="project-card" href="https://arxiv.org/abs/1403.3610" target="_blank" rel="noopener noreferrer">
+                  <div class="project-card__top">
+                    <h2 class="project-card__title">Making risk minimization tolerant to label noise</h2>
+                    <span class="project-card__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+                    </span>
+                  </div>
+                  <p class="project-card__authors">Aritra Ghosh, Naresh Manwani, P.S. Sastry</p>
+                  <p class="project-card__venue">Neurocomputing &middot; 2015</p>
+                  <ul class="tag-list"><li>Noisy labels</li><li>Theory</li><li>Robust losses</li></ul>
+                </a>
+              </li>
+              <li data-tags="noisy-labels">
+                <a class="project-card" href="https://arxiv.org/abs/1805.07836" target="_blank" rel="noopener noreferrer">
+                  <div class="project-card__top">
+                    <h2 class="project-card__title">Generalized Cross Entropy Loss for Training Deep Neural Networks with Noisy Labels</h2>
+                    <span class="project-card__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+                    </span>
+                  </div>
+                  <p class="project-card__authors">Zhilu Zhang, Mert R. Sabuncu</p>
+                  <p class="project-card__venue">NeurIPS &middot; 2018</p>
+                  <ul class="tag-list"><li>Noisy labels</li><li>Robust losses</li></ul>
+                </a>
+              </li>
               <li data-tags="noisy-labels">
                 <a class="project-card" href="https://arxiv.org/abs/1706.02613" target="_blank" rel="noopener noreferrer">
                   <div class="project-card__top">
