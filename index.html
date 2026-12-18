@@ -126,9 +126,10 @@
               <h1 class="hero__title">Aref Azizian</h1>
               <p class="hero__lead"><span>AI Engineer at System Group</span><span class="sr-only">, </span> <span>Ph.D. student at Amirkabir University of Technology</span></p>
               <p class="hero__intro">
-                I build LLM systems &mdash; RAG pipelines, AI agents, and internal
-                AI tooling that has made 400+ engineers more productive. My
-                research is on learning from noisy labels.
+                I study how vision models learn from imperfect data. Our
+                <a href="/research/#a-committee-of-one">ICLR 2027 paper</a>
+                shows how one model can detect mislabeled images. At System Group,
+                I build AI tools for more than 400 engineers.
               </p>
               <div class="hero__actions">
                 <a class="btn btn--primary" href="/about/">View resume</a>
@@ -161,7 +162,7 @@
           <dl class="now">
             <div class="now__item">
               <dt>Now researching</dt>
-              <dd>Learning from noisy labels in deep networks</dd>
+              <dd>How to correct labels without losing difficult examples</dd>
             </div>
             <div class="now__item">
               <dt>Now building</dt>
@@ -184,30 +185,30 @@
             </header>
             <ul class="project-grid">
               <li>
-                <a class="project-card" href="https://doi.org/10.1016/j.asoc.2026.116836" target="_blank" rel="noopener noreferrer">
-                  <p class="project-card__kicker">Journal article &middot; Applied Soft Computing 2026</p>
+                <a class="project-card" href="https://github.com/stormaref/A-Committee-of-One" target="_blank" rel="noopener noreferrer">
+                  <p class="project-card__kicker">Accepted &middot; ICLR 2027 &middot; Code</p>
                   <div class="project-card__top">
-                    <h3 class="project-card__title">Contrastive siamese ensemble for high-fidelity label noise detection &amp; correction: Theory &amp; experiments</h3>
+                    <h3 class="project-card__title">A Committee of One: Detecting and Correcting Label Noise with Test-Time Augmentation</h3>
                     <span class="project-card__icon" aria-hidden="true">
                       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
                     </span>
                   </div>
                   <p class="project-card__desc">
-                    The journal version of my M.Sc. thesis: an ensemble of contrastive Siamese networks that detects and corrects instance-dependent label noise, with theory and experiments.
+                    One classifier predicts labels for 12 augmented views of each image. We use its votes to flag and correct likely labeling errors.
                   </p>
                 </a>
               </li>
               <li>
-                <a class="project-card" href="https://ieeexplore.ieee.org/document/10931077" target="_blank" rel="noopener noreferrer">
-                  <p class="project-card__kicker">Paper &middot; IEEE ICSPIS 2024</p>
+                <a class="project-card" href="https://doi.org/10.1016/j.asoc.2026.116836" target="_blank" rel="noopener noreferrer">
+                  <p class="project-card__kicker">Journal article &middot; Applied Soft Computing 2027</p>
                   <div class="project-card__top">
-                    <h3 class="project-card__title">Preventing Overfitting on Noisy Labels Through Adaptive Checkpointing</h3>
+                    <h3 class="project-card__title">Contrastive Siamese ensemble for high-fidelity label noise detection &amp; correction: Theory &amp; experiments</h3>
                     <span class="project-card__icon" aria-hidden="true">
                       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
                     </span>
                   </div>
                   <p class="project-card__desc">
-                    An adaptive checkpointing method that keeps deep networks from overfitting to noisy training labels.
+                    We used disagreement among Siamese networks to detect labeling errors and studied how correlated mistakes affect false positives.
                   </p>
                 </a>
               </li>
